@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "OCI Application Planner",
+  "short_name": "OCI Planner",
+  "description": "An interactive OCI application checklist for US-born minors in Arizona.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#103f3c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
